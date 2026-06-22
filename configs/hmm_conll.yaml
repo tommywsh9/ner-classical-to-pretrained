@@ -1,0 +1,5 @@
+name: hmm_conll
+dataset: conll2003
+model: hmm
+seed: 42
+device: cuda:0

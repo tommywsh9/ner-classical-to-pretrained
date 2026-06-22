@@ -1,0 +1,20 @@
+{
+  "config": {
+    "name": "bilstm_crf_conll",
+    "dataset": "conll2003",
+    "model": "bilstm_crf",
+    "seed": 42,
+    "epochs": 30,
+    "use_char": true,
+    "device": "cuda:0"
+  },
+  "metrics": {
+    "precision": 0.8281720049548752,
+    "recall": 0.8286118980169972,
+    "f1": 0.828391893087884,
+    "illegal_transition_rate": 2.153547970281038e-05
+  },
+  "report": "              precision    recall  f1-score   support\n\n         LOC     0.8217    0.9005    0.8593      1668\n        MISC     0.7360    0.7507    0.7433       702\n         ORG     0.8546    0.7182    0.7805      1661\n         PER     0.8521    0.9017    0.8762      1617\n\n   micro avg     0.8282    0.8286    0.8284      5648\n   macro avg     0.8161    0.8178    0.8148      5648\nweighted avg     0.8294    0.8286    0.8265      5648\n",
+  "elapsed_sec": 191.26137828826904,
+  "best_dev_f1": 0.891197837472546
+}

@@ -1,0 +1,7 @@
+name: bilstm_crf_nochar_conll
+dataset: conll2003
+model: bilstm_crf
+seed: 42
+epochs: 30
+use_char: false
+device: cuda:0

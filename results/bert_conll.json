@@ -1,0 +1,21 @@
+{
+  "config": {
+    "name": "bert_conll",
+    "dataset": "conll2003",
+    "model": "bert",
+    "seed": 42,
+    "model_name": "bert-base-cased",
+    "epochs": 4,
+    "batch_size": 32,
+    "device": "cuda:0"
+  },
+  "metrics": {
+    "precision": 0.9051875219067648,
+    "recall": 0.9144830028328612,
+    "f1": 0.9098115201691035,
+    "illegal_transition_rate": 0.001076773985140519
+  },
+  "report": "              precision    recall  f1-score   support\n\n         LOC     0.9408    0.9239    0.9322      1668\n        MISC     0.7589    0.8205    0.7885       702\n         ORG     0.8817    0.9061    0.8937      1661\n         PER     0.9632    0.9542    0.9587      1617\n\n   micro avg     0.9052    0.9145    0.9098      5648\n   macro avg     0.8861    0.9012    0.8933      5648\nweighted avg     0.9072    0.9145    0.9106      5648\n",
+  "elapsed_sec": 63.736189126968384,
+  "best_dev_f1": 0.9414625964441463
+}

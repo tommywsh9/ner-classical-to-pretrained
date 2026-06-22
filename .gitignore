@@ -1,0 +1,22 @@
+# data & artifacts（数据集与 GloVe 不入库,clone 后用 scripts/download_data.py 重新生成）
+data/
+*.pt
+*.bin
+*.safetensors
+results/checkpoints/
+runs/
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# report/ 不纳入代码仓库(报告作为独立文档交付)
+report/
+
+# tooling
+.omc/
+
+# os
+.DS_Store

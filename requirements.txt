@@ -1,0 +1,11 @@
+# 安装顺序:先按 scripts/setup_torch.sh 装 torch(控制 CUDA 版本),再 pip install -r requirements.txt
+transformers>=4.44
+datasets>=2.20
+seqeval>=1.2.2
+sklearn-crfsuite>=0.5.0
+scikit-learn>=1.3
+numpy
+tqdm
+pyyaml
+matplotlib
+accelerate>=0.33

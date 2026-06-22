@@ -1,0 +1,74 @@
+{
+  "conll2003/hmm": {
+    "precision": 0.5811699550017307,
+    "recall": 0.5945467422096318,
+    "f1": 0.5877822510064765,
+    "illegal_transition_rate": 0.0
+  },
+  "conll2003/crf_feature": {
+    "precision": 0.8192026951151039,
+    "recall": 0.7749645892351275,
+    "f1": 0.7964698389591482,
+    "illegal_transition_rate": 0.0
+  },
+  "conll2003/bilstm": {
+    "precision": 0.8128378378378378,
+    "recall": 0.8519830028328612,
+    "f1": 0.8319502074688797,
+    "illegal_transition_rate": 0.0029718961989878326
+  },
+  "conll2003/bilstm_crf": {
+    "precision": 0.8281720049548752,
+    "recall": 0.8286118980169972,
+    "f1": 0.828391893087884,
+    "illegal_transition_rate": 2.153547970281038e-05
+  },
+  "conll2003/bert": {
+    "precision": 0.9051875219067648,
+    "recall": 0.9144830028328612,
+    "f1": 0.9098115201691035,
+    "illegal_transition_rate": 0.001076773985140519
+  },
+  "conll2003/bert_crf": {
+    "precision": 0.8945096685082873,
+    "recall": 0.9173158640226629,
+    "f1": 0.9057692307692308,
+    "illegal_transition_rate": 0.0014644126197911058
+  },
+  "msra/hmm": {
+    "precision": 0.5423697725605282,
+    "recall": 0.4777059773828756,
+    "f1": 0.507988318158392,
+    "illegal_transition_rate": 0.0
+  },
+  "msra/crf_feature": {
+    "precision": 0.8778059377262853,
+    "recall": 0.7833602584814217,
+    "f1": 0.8278982414205225,
+    "illegal_transition_rate": 5.793709190560889e-06
+  },
+  "msra/bilstm": {
+    "precision": 0.7730751210370139,
+    "recall": 0.7996768982229402,
+    "f1": 0.7861510362900024,
+    "illegal_transition_rate": 0.003302414238619707
+  },
+  "msra/bilstm_crf": {
+    "precision": 0.8715008431703204,
+    "recall": 0.8348949919224555,
+    "f1": 0.8528052805280527,
+    "illegal_transition_rate": 0.0
+  },
+  "msra/bert": {
+    "precision": 0.9418437162405473,
+    "recall": 0.9459312839059675,
+    "f1": 0.9438830747022735,
+    "illegal_transition_rate": 0.0004922865226184898
+  },
+  "msra/bert_crf": {
+    "precision": 0.9358375269590223,
+    "recall": 0.9415913200723327,
+    "f1": 0.9387056066342168,
+    "illegal_transition_rate": 0.00021945302815523039
+  }
+}

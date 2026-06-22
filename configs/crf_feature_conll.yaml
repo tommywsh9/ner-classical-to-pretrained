@@ -1,0 +1,5 @@
+name: crf_feature_conll
+dataset: conll2003
+model: crf_feature
+seed: 42
+device: cuda:0

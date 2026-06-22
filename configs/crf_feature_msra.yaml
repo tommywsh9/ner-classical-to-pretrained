@@ -1,0 +1,5 @@
+name: crf_feature_msra
+dataset: msra
+model: crf_feature
+seed: 42
+device: cuda:1

@@ -1,0 +1,8 @@
+name: bert_crf_conll
+dataset: conll2003
+model: bert_crf
+seed: 42
+model_name: bert-base-cased
+epochs: 4
+batch_size: 32
+device: cuda:0

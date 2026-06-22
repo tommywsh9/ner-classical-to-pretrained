@@ -1,0 +1,8 @@
+name: bilstm_crf_glove_conll
+dataset: conll2003
+model: bilstm_crf
+seed: 42
+epochs: 30
+use_char: true
+pretrained: glove
+device: cuda:0

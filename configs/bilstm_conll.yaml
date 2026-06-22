@@ -1,0 +1,7 @@
+name: bilstm_conll
+dataset: conll2003
+model: bilstm
+seed: 42
+epochs: 30
+use_char: true
+device: cuda:0

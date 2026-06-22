@@ -1,0 +1,21 @@
+{
+  "config": {
+    "name": "bert_msra",
+    "dataset": "msra",
+    "model": "bert",
+    "seed": 42,
+    "model_name": "bert-base-chinese",
+    "epochs": 4,
+    "batch_size": 32,
+    "device": "cuda:1"
+  },
+  "metrics": {
+    "precision": 0.9418437162405473,
+    "recall": 0.9459312839059675,
+    "f1": 0.9438830747022735,
+    "illegal_transition_rate": 0.0004922865226184898
+  },
+  "report": "              precision    recall  f1-score   support\n\n         LOC     0.9570    0.9472    0.9521      2820\n         ORG     0.8839    0.9157    0.8995      1305\n         PER     0.9674    0.9715    0.9695      1405\n\n   micro avg     0.9418    0.9459    0.9439      5530\n   macro avg     0.9361    0.9448    0.9403      5530\nweighted avg     0.9424    0.9459    0.9441      5530\n",
+  "elapsed_sec": 342.049546957016,
+  "best_dev_f1": 0.9556683135265055
+}

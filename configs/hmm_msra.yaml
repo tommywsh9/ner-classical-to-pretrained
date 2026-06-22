@@ -1,0 +1,5 @@
+name: hmm_msra
+dataset: msra
+model: hmm
+seed: 42
+device: cuda:1

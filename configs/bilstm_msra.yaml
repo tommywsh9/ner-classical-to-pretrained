@@ -1,0 +1,7 @@
+name: bilstm_msra
+dataset: msra
+model: bilstm
+seed: 42
+epochs: 20
+use_char: false
+device: cuda:1

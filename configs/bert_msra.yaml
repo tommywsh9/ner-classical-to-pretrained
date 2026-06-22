@@ -1,0 +1,8 @@
+name: bert_msra
+dataset: msra
+model: bert
+seed: 42
+model_name: bert-base-chinese
+epochs: 4
+batch_size: 32
+device: cuda:1
